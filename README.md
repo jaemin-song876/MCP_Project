@@ -8,5 +8,7 @@ I completed this tutorial to learn the fundamentals of building a Minecraft serv
 
 ### Demo
 <img width="2545" height="1350" alt="image" src="https://github.com/user-attachments/assets/32e83328-d629-451f-8b0c-b1e8fb5d7028" />
-<img width="2552" height="1366" alt="image" src="https://github.com/user-attachments/assets/f830fb8b-7fbb-4d45-a286-cda9e7a90687" />
+
+<img width="2528" height="1362" alt="image" src="https://github.com/user-attachments/assets/0a9ed5e5-f077-4205-82f1-fdb37766e18a" />
+
 
